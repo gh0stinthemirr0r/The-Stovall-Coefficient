@@ -35,7 +35,7 @@ Pick a place, a time window, and any age range you want to study (18+). Leave yo
 The last row, **O**, is the Stovall Coefficient. To calculate it, split the eligible adults into groups that don't overlap. For each group $c$, multiply its size $N_c$ by the probability of mutual openness $P_c(M)$, then by the chance of crossing paths *given that mutual openness* $P_c(H \mid M)$. Add up the results.
 
 $$
-\mathrm{SC} = O = \sum_c N_c \, P_c(M) \, P_c(H \mid M)
+\mathrm{SC} = O = \sum_c N_c \cdot P_c(M) \cdot P_c(H \mid M)
 $$
 
 Suppose **16%** of **1,200** adults aged 35–44 would be mutually receptive. That gives **192**. If half of *those 192* could realistically cross paths with you, that group contributes **96** to SC.

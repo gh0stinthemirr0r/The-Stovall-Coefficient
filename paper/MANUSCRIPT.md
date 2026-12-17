@@ -56,7 +56,7 @@ Mutual receptivity is the joint event $M_{ri}(k)=U_i\cap I_{ri}(k)\cap B_{ri}$.
 The conceptual estimand is
 
 $$
-\mathrm{SC}(r,g,t,k,F)=\sum_{i\ne r}w_i\,G_i(g,t)F_i(r)\,\Pr\!\left(M_{ri}(k)\cap H_{ri}(t)\mid X_i,X_r,g,t\right).
+\mathrm{SC}(r,g,t,k,F)=\sum_{i\ne r} w_i G_i(g,t) F_i(r) \Pr\left(M_{ri}(k)\cap H_{ri}(t)\mid X_i,X_r,g,t\right).
 $$
 
 Here `X_i` and `X_r` contain the relevant, voluntarily reported covariates. **The joint conditional probability is the primary definition.** The [calculator](../src/stovall.py) implements the chain rule $P(M\cap H)=P(M)P(H\mid M)$ within each group with positive mutual probability. Groups with zero mutual probability contribute zero. This allows encounter opportunities and mutual receptivity to be dependent.
@@ -64,7 +64,7 @@ Here `X_i` and `X_r` contain the relevant, voluntarily reported covariates. **Th
 For **mutually exclusive cells** $c$ in the target area, let $N_c$ count other adults, $F_c$ indicate eligibility, and $\widehat p_c$ estimate the joint probability of mutual receptivity and encounter opportunity. The grouped form is
 
 $$
-\widehat{\mathrm{SC}}=\sum_{c\in\mathcal C}N_c\,F_c\,\widehat p_c.
+\widehat{\mathrm{SC}} = \sum_{c\in\mathcal C} N_c \cdot F_c \cdot \widehat p_c.
 $$
 
 Cell partitions must count each person once. For example, “women,” “transgender people,” and “nonbinary people” must **not** be naively added as separate totals because these categories can overlap. Multi-label identity can be represented in covariates without summing overlapping marginal populations. When data do not support a unique cross-classification, report partial identification bounds or explicitly labeled scenarios rather than fabricated precise estimates.
