@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this methodological research proposal using the following metadata."
+title: "The Stovall Coefficient: A Gender-Inclusive, Orientation-Aware, Age-Conditioned Framework for Estimating Reciprocal Dating Opportunity"
+type: software
+version: "3.1"
+date-released: 2026-12-17
+repository-code: "https://github.com/gh0stinthemirr0r/The-Stovall-Coefficient"
+authors:
+  - family-names: Stovall
+    given-names: Aaron
+abstract: "Proposed, unvalidated statistical framework for estimating aggregate reciprocal adult dating opportunity."
